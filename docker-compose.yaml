@@ -1,6 +1,6 @@
 services:
   wordpress:
-    image: wordpress:latest
+    image: wordpress:7.1.5-php8.3-apache
     restart: unless-stopped
     ports:
       - "${WORDPRESS_PORT:-8080}:80"
