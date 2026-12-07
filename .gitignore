@@ -1,0 +1,20 @@
+# Environment variables
+.env
+.env.*
+!example.env
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# SSH keys and certificates
+.ssh/
+*.pem
+*.key
