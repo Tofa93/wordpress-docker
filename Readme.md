@@ -4,16 +4,11 @@ A containerized WordPress deployment using Docker Compose and MariaDB, developed
 
 ## Table of Contents
 
-- [Description](#description)
 - [Repository Structure](#repository-structure)
 - [Quickstart](#quickstart)
 - [Usage](#usage)
 - [Security](#security)
 - [Testing](#testing)
-
-## Description
-
-This repository provides a Docker Compose setup for running WordPress with a MariaDB database.
 
 ### Features
 
@@ -27,7 +22,7 @@ This repository provides a Docker Compose setup for running WordPress with a Mar
 ## Repository Structure
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `docker-compose.yaml` | Defines services, volumes, and networking. |
 | `.gitignore` | Excludes sensitive and unnecessary files. |
 | `example.env` | Template for environment variables. |
@@ -48,7 +43,7 @@ The `.env` file must be created locally and is excluded from version control.
 Clone the repository:
 
 ```bash
-git clone https://github.com/tofa93/wordpress-docker.git
+git clone git@github.com:Tofa93/wordpress-docker.git
 cd wordpress-docker
 ```
 
@@ -58,13 +53,13 @@ Create the environment configuration:
 cp example.env .env
 ```
 
-On Windows PowerShell:
-
-```powershell
-Copy-Item example.env .env
-```
-
 Configure the required database credentials in `.env`.
+
+> [!WARNING]
+> The provided `example.env` contains insecure example credentials.
+> Replace all placeholder credentials with strong, unique values
+> in your `.env` file before starting the application.
+> Never commit your `.env` file to version control.
 
 Start the application:
 
@@ -84,7 +79,7 @@ Complete the WordPress installation wizard and create an administrator account.
 ### Environment Variables
 
 | Variable | Description | Default |
-|---|---|---|
+| --- | --- | --- |
 | `WORDPRESS_PORT` | External WordPress port | `8080` |
 | `DB_NAME` | Database name | `wordpress` |
 | `DB_USER` | Database username | Required |
