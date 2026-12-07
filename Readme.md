@@ -159,4 +159,4 @@ The following tests were successfully performed locally and on a cloud VM:
 - [x] Automatic WordPress container restart
 - [x] Automatic MariaDB container restart
 
-The deployment meets the functional requirements of the project checklist.# WordPress Docker Deployment
+The deployment meets the functional requirements of the project checklist.
